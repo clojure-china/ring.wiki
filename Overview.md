@@ -1,0 +1,22 @@
+Ring is composed of functions and maps.
+
+### Request and response
+
+Maps are used represent the HTTP request and response. 
+
+### Handlers
+
+Handlers are functions that take a request map as their argument, and return a response map. Your web application will be represented as a handler function.
+
+```clojure
+(defn what-is-my-address [request]
+  {:status  200
+   :headers {"Content-Type" "text/plain"}
+   :body    (:remote-addr request)})
+```
+
+### Middleware
+
+Middleware are functions that take a handler as their first argument, and return a new handler.
+
+### Adapters
