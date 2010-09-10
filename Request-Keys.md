@@ -22,6 +22,5 @@ These keys are added by the middleware function [[ring.middleware.params/wrap-pa
 Note that parameter names are stored as Strings, not keywords.
 
 * `:query-params` - A map of url-encoded parameters parsed from the request query string.
-* `:form-params` - A map of url-encoded parameters parsed from the request body.<br />
-  The body is only parsed if the content type is set to `application/x-www-form-urlencoded`.
+* `:form-params` - A map of url-encoded parameters parsed from the request body. The body is only parsed if the content type is set to `application/x-www-form-urlencoded`.
 * `:params` - A merged map of all parameter types.
