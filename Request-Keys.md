@@ -14,4 +14,14 @@ These are the standard keys added to all Ring requests.
 * `:character-encoding` - The name of the character encoding used in the request body, if known. *(Optional, String)*
 * `:headers` - A Clojure map of downcased header name Strings to corresponding header value Strings. *(Required, IPersistentMap)*
 * `:body` - An InputStream for the request body, if present. *(Optional, InputStream)*
-  
+
+### Parameters
+
+These keys are added by the middleware function [[ring.middleware.params/wrap-params|http://mmcgrana.github.com/ring/middleware.params-api.html#ring.middleware.params/wrap-params]]
+
+Note that parameter names are stored as Strings, not keywords.
+
+* `:query-params` - A map of url-encoded parameters parsed from the request query string.
+* `:form-params` - A map of url-encoded parameters parsed from the request body.<br />
+  The body is only parsed if the content type is set to `application/x-www-form-urlencoded`.
+* `:params` - A merged map of all parameter types.
