@@ -12,7 +12,7 @@ These are the standard keys added to all Ring requests.
 * `:content-type` - The MIME type of the request body, if known. *(Optional, String)*
 * `:content-length` - The number of bytes in the request body, if known. *(Optional, Integer)*  
 * `:character-encoding` - The name of the character encoding used in the request body, if known. *(Optional, String)*
-* `:headers` - A Clojure map of downcased header name Strings to corresponding header value Strings. *(Required, IPersistentMap)*
+* `:headers` - A Clojure map of downcased header name Strings to corresponding header value Strings. *(Required, Map)*
 * `:body` - An InputStream for the request body, if present. *(Optional, InputStream)*
 
 ### Parameters
