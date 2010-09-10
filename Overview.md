@@ -8,6 +8,8 @@ Maps are used represent the HTTP request and response.
 
 Handlers are functions that take a request map as their argument, and return a response map. Your web application will be represented as a handler function.
 
+Here is an example of a handler that returns a text response containing the client's hostname or IP address:
+
 ```clojure
 (defn what-is-my-address [request]
   {:status  200
