@@ -22,6 +22,11 @@ Here is an example of a handler that returns a text response containing the clie
 
 ### Middleware
 
-Middleware are functions that take a handler as their first argument, and return a new handler.
+Middleware are [[higher-order|http://en.wikipedia.org/wiki/Higher-order_function]] functions that take a handler as their first argument, and return a new handler.
+
+Much of Ring's core library is based around middleware, and much of the power of Ring can be attributed to its middleware design.
+
+* [[Standard middleware]]
+* [[Middleware patterns]]
 
 ### Adapters
