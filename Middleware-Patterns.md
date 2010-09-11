@@ -14,3 +14,16 @@ Here is an example that adds a `:user` key to the request, if there is a user ID
 ```
 
 The `get-user-by-id` function will depend on how the application is stores user information.
+
+### Wrapping the handler in a binding
+
+Often it is useful to bind an object to a var for the duration of a handler.
+
+Here is an example that wraps a handler in the [[clojure.contrib.sql/with-connection|http://richhickey.github.com/clojure-contrib/sql-api.html#clojure.contrib.sql/with-connection] macro.
+
+```clojure
+(defn wrap-sql-connection [handler db-spec]
+  (fn [request]
+    (with-connection db-spec
+      (handler request))))
+```
