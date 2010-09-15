@@ -30,3 +30,14 @@ Much of Ring's core library is based around middleware, and much of the power of
 * [[Middleware patterns]]
 
 ### Adapters
+
+Adapters connect a handler to a HTTP server, allowing a user to access your web application via a browser.
+
+The first argument of an adapter is the handler. The second argument is a map of options.
+
+Here is an example of the commonly used Jetty adapter:
+
+```clojure
+(use 'ring.adapter.jetty)
+(run-jetty what-is-my-address {:port 8080})
+```
