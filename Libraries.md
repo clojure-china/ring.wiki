@@ -6,13 +6,11 @@ Community-supported libraries for use in Ring-based applications:
 * [fjord](http://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](http://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scriptjure
 * [graft](http://github.com/hiredman/graft): Translate URIs to functions for Ring
-
 * [ring-basic-authentication](http://github.com/remvee/ring-basic-authentication): Middleware for enforcing basic auth
 * [ring-json-params](http://github.com/mmcgrana/ring-json-params): Middleware for parsing JSON into params
 * [ring-gzip-middleware](http://github.com/mikejs/ring-gzip-middleware): Middleware for gzip'ing response bodies
 * [ring-etag-middleware](http://github.com/mikejs/ring-etag-middleware): Middleware for handling etag'ing and sending appropriate 304 responses
 * [ring-upload-progress](http://github.com/mikejs/ring-mongrel2-adapter): Middleware for parsing multipart uploads and proving progress feedback
 * [hoptoad](http://github.com/alandipert/hoptoad): Middleware for sending exceptions to Hoptoad
-
 * [ring-netty-adapter](http://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](http://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter
