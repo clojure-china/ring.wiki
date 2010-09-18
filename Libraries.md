@@ -6,6 +6,7 @@ Community-supported libraries for use in Ring-based applications:
 * [fjord](http://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](http://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scriptjure
 * [graft](http://github.com/hiredman/graft): Translate URIs to functions for Ring
+* [clout](http://github.com/weavejester/clout): HTTP route matching for Ring request maps
 * [ring-basic-authentication](http://github.com/remvee/ring-basic-authentication): Middleware for enforcing basic auth
 * [ring-json-params](http://github.com/mmcgrana/ring-json-params): Middleware for parsing JSON into params
 * [ring-gzip-middleware](http://github.com/mikejs/ring-gzip-middleware): Middleware for gzip'ing response bodies
