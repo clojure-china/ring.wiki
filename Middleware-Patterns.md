@@ -19,7 +19,7 @@ The `get-user-by-id` function will depend on how the application is stores user 
 
 Often it is useful to bind an object to a var for the duration of a handler.
 
-Here is an example that wraps a handler in the [[clojure.contrib.sql/with-connection|http://richhickey.github.com/clojure-contrib/sql-api.html#clojure.contrib.sql/with-connection] macro.
+Here is an example that wraps a handler in the [[clojure.contrib.sql/with-connection|http://richhickey.github.com/clojure-contrib/sql-api.html#clojure.contrib.sql/with-connection]] macro.
 
 ```clojure
 (defn wrap-sql-connection [handler db-spec]
