@@ -27,3 +27,14 @@ Here is an example that wraps a handler in the [[clojure.contrib.sql/with-connec
     (with-connection db-spec
       (handler request))))
 ```
+
+### Conditionally executing the handler
+
+```clojure
+(defn wrap-auth [handler]
+  (fn [request]
+    (if (authorized? request)
+      (handler request)
+      (-> (response "Access Denied)
+          (status 403)))))
+```
