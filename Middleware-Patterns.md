@@ -35,6 +35,6 @@ Here is an example that wraps a handler in the [[clojure.contrib.sql/with-connec
   (fn [request]
     (if (authorized? request)
       (handler request)
-      (-> (response "Access Denied)
+      (-> (response "Access Denied")
           (status 403)))))
 ```
