@@ -8,13 +8,13 @@ Parameters in the HTTP body and URL query string are parsed into Clojure maps. T
 "foo=bar" => {"foo" "bar"}
 ```
 
-If the same parameter name occurs twice, both values are placed in a vector:
+If the same parameter name occurs more than once, the values are placed in order into a vector:
 
 ```clojure
 "foo=bar&foo=baz" => {"foo" ["bar" "baz"]}
 ```
 
-The parameter maps are added to the following keys in the request map:
+The parsed parameter maps are added to the following keys in the request map:
 
 * `:query-params` - parameters parsed from the URL query string
 * `:form-params` - parameters parsed from the HTTP body
