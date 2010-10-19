@@ -2,13 +2,25 @@
 
 The `[[ring.middleware.params/wrap-params|http://mmcgrana.github.com/ring/middleware.params-api.html#ring.middleware.params/wrap-params]]` middleware function adds support for url-encoded parameters.
 
-It adds following keys are added to the request map:
+Parameters in the HTTP body and URL query string are parsed into Clojure maps. The keys and values in the map are strings. For example:
 
-* `:query-params` - A map of url-encoded parameters parsed from the request query string.
-* `:form-params` - A map of url-encoded parameters parsed from the request body. The body is only parsed if the content type is set to `application/x-www-form-urlencoded`.
-* `:params` - A merged map of all parameter types.
+```clojure
+"foo=bar" => {"foo" "bar"}
+```
 
-The parameter keys are stored as strings.
+If the same parameter name occurs twice, both values are placed in a vector:
+
+```clojure
+"foo=bar&foo=baz" => {"foo" ["bar" "baz"]}
+```
+
+The parameter maps are added to the following keys in the request map:
+
+* `:query-params` - parameters parsed from the URL query string
+* `:form-params` - parameters parsed from the HTTP body
+* `:params` - A merged map of all parameter types
+
+An example of use:
 
 ```clojure
 (ns example.params
