@@ -13,5 +13,6 @@ Community-supported libraries for use in Ring-based applications:
 * [ring-etag-middleware](http://github.com/mikejs/ring-etag-middleware): Middleware for handling etag'ing and sending appropriate 304 responses
 * [ring-upload-progress](http://github.com/mikejs/ring-mongrel2-adapter): Middleware for parsing multipart uploads and proving progress feedback
 * [hoptoad](http://github.com/alandipert/hoptoad): Middleware for sending exceptions to Hoptoad
+* [clj-hoptoad](http://github.com/leadtune/clj-hoptoad) Another library for sending exceptions to Hoptoad
 * [ring-netty-adapter](http://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](http://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter
