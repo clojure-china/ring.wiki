@@ -9,7 +9,11 @@ Maps are used represent the HTTP request and response. Additional keys can be ad
 
 ### Handlers
 
-Handlers are functions that take a request map as their argument, and return a response map. Your web application will be represented as a handler function.
+Handlers are functions that take a request map as their argument, and return a response map.
+
+    request --> handler --> response
+
+Your web application will be represented as a handler function.
 
 Here is an example of a handler that returns a text response containing the client's hostname or IP address:
 
