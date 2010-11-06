@@ -13,7 +13,7 @@ Here is an example that adds a `:user` key to the request, if there is a user ID
         (handler request))))
 ```
 
-The `get-user-by-id` function will depend on how the application is stores user information.
+The `get-user-by-id` function will depend on how the application stores user information.
 
 ### Wrapping the handler in a binding
 
