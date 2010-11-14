@@ -15,5 +15,7 @@ Community-supported libraries for use in Ring-based applications:
 * [hoptoad](http://github.com/alandipert/hoptoad): Middleware for sending exceptions to Hoptoad
 * [clj-hoptoad](http://github.com/leadtune/clj-hoptoad): Another library for sending exceptions to Hoptoad
 * [permacookie](http://github.com/cvillecsteele/permacookie): Set a permanent cookie in users' browsers to identify visitors
+* [session-expiry](http://github.com/hozumi/session-expiry): Middleware for setting session timeout
+* [mongodb-session](http://github.com/hozumi/mongodb-session): Http sessions into mongodb
 * [ring-netty-adapter](http://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](http://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter
