@@ -12,8 +12,8 @@ Add ring-core and ring-jetty-adapter as a dependencies in `project.clj`.
   :description "FIXME: write"
   :dependencies [[org.clojure/clojure "1.2.0"]
                  [org.clojure/clojure-contrib "1.2.0"]
-                 [ring/ring-core "0.3.2"]
-                 [ring/ring-jetty-adapter "0.3.2"]])
+                 [ring/ring-core "0.3.4"]
+                 [ring/ring-jetty-adapter "0.3.4"]])
 ```
 
 Use Leiningen to download the new dependencies.
