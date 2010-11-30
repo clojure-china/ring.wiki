@@ -11,7 +11,7 @@ Community-supported libraries for use in Ring-based applications:
 * [ring-json-params](http://github.com/mmcgrana/ring-json-params): Middleware for parsing JSON into params
 * [ring-gzip-middleware](http://github.com/mikejs/ring-gzip-middleware): Middleware for gzip'ing response bodies
 * [ring-etag-middleware](http://github.com/mikejs/ring-etag-middleware): Middleware for handling etag'ing and sending appropriate 304 responses
-* [ring-upload-progress](http://github.com/mikejs/ring-mongrel2-adapter): Middleware for parsing multipart uploads and proving progress feedback
+* [ring-upload-progress](https://github.com/joodie/ring-upload-progress): Middleware for parsing multipart uploads and proving progress feedback
 * [hoptoad](http://github.com/alandipert/hoptoad): Middleware for sending exceptions to Hoptoad
 * [clj-hoptoad](http://github.com/leadtune/clj-hoptoad): Another library for sending exceptions to Hoptoad
 * [permacookie](http://github.com/cvillecsteele/permacookie): Set a permanent cookie in users' browsers to identify visitors
