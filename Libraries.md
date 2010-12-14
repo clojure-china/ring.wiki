@@ -20,3 +20,7 @@ Community-supported libraries for use in Ring-based applications:
 * [ring-netty-adapter](http://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](http://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter
 * [rrss](https://github.com/paraseba/rrss): Redis session store
+* [ring-mock](https://github.com/weavejester/ring-mock): Generate mock request maps for testing Ring applications
+* [ring-serve](https://github.com/weavejester/ring-serve): Library for running a development web server in the REPL
+* [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
+* [lein-ring](https://github.com/weavejester/lein-ring): Leiningen plugin for Ring
