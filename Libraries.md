@@ -19,3 +19,4 @@ Community-supported libraries for use in Ring-based applications:
 * [mongodb-session](http://github.com/hozumi/mongodb-session): Http sessions into mongodb
 * [ring-netty-adapter](http://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](http://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter
+* [rrss](https://github.com/paraseba/rrss): Redis session store
