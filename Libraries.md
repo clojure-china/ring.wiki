@@ -24,4 +24,4 @@ Community-supported libraries for use in Ring-based applications:
 * [ring-serve](https://github.com/weavejester/ring-serve): Library for running a development web server in the REPL
 * [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 * [lein-ring](https://github.com/weavejester/lein-ring): Leiningen plugin for Ring
-* [lein-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
+* [ring-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
