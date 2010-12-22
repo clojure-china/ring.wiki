@@ -25,3 +25,4 @@ Community-supported libraries for use in Ring-based applications:
 * [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 * [lein-ring](https://github.com/weavejester/lein-ring): Leiningen plugin for Ring
 * [ring-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
+* [necessary-evil](https://github.com/brehaut/necessary-evil): A library for XML-RPC servers and client requests.
