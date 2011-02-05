@@ -27,3 +27,37 @@ You also need to add a new `ring` key, which specifies your Ring handler functio
 ```
 
 Now run the command `lein ring server` to start the web server. For more information, see Lein-Ring's [README][lein-ring-README].
+
+# Using middleware
+
+Another solution is to use [wrap-reload][wrap-reload] from the ring-devel library. It reloads selected libraries before each request. Update your `project.clj` to include ring-devel as a dependency:
+
+[wrap-reload]: http://mmcgrana.github.com/ring/middleware.reload-api.html#ring.middleware.reload/wrap-reload
+
+```clojure
+:dev-dependencies [[ring/ring-devel "0.3.5"]]
+```
+
+Next you need to wrap your handler function using wrap-reload. It takes a handler and a list of namespaces to be reloaded. You need to pass the handler inside a var. For example, here's an adapted version of the [[Getting Started]] tutorial:
+
+```clojure
+(ns hello-world.core
+  (:use ring.middleware.reload))
+
+(defn handler [request]
+    {:status 200
+     :headers {"Content-Type" "text/html"}
+     :body "Hello World"})
+
+(def app
+  (wrap-reload #'handler '(hello-world.core)))
+```
+
+Run it from the REPL:
+
+```clojure
+=> (use 'ring.adapter.jetty)
+=> (use 'hello-world.core)
+=> (run-jetty app {:port 3000})
+```
+
