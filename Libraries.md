@@ -26,3 +26,4 @@ Community-supported libraries for use in Ring-based applications:
 * [lein-ring](https://github.com/weavejester/lein-ring): Leiningen plugin for Ring
 * [ring-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
 * [necessary-evil](https://github.com/brehaut/necessary-evil): A library for XML-RPC servers and client requests.
+* [atompub](https://github.com/mattdw/atompub): A library for Atom syndication (feeds) and the Atom Publishing Protocol for weblog editing and similar.
