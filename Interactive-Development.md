@@ -17,7 +17,7 @@ You can also use [Lein-Ring][lein-ring]. It's a Leiningen plugin for automating 
 [lein-ring-README]: https://github.com/weavejester/lein-ring/blob/master/README.md
 
 ```clojure
-:dev-dependencies [[lein-ring "0.3.0"]]
+:dev-dependencies [[lein-ring "0.4.0"]]
 ```
 
 You also need to add a new `ring` key, which specifies your Ring handler function, like this:
