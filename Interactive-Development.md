@@ -77,5 +77,5 @@ Ensure that:
 For example:
 
 ```clojure
-(future (run-jetty #'my-handler {:port 8080}))
+user> (defonce server (run-jetty #'handler {:port 8080 :join? false}))
 ```
