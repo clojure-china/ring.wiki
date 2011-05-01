@@ -1,62 +1,81 @@
-If you want to reload your source files without needing to restart your adapter, you need to:
+When developing with Ring, you may find yourself wanting to reload your source files without restarting your development server.
 
-* Run your adapter in a background thread so it doesn't block your REPL.
-* Pass your handler function to the adapter as a var, so it will be updated when you reload the namespace.
+There are three ways of doing this:
 
-For example:
+### 1. Using Lein-Ring
 
-```clojure
-(future (run-jetty (var my-handler) {:port 8080}))
-```
-
-## Lein-Ring
-
-You can also use [Lein-Ring][lein-ring]. It's a Leiningen plugin for automating common Ring tasks. It provides a command to start a development web server that automatically reloads modified source files. Add it as a dependency to your `project.clj`:
-
-[lein-ring]: https://github.com/weavejester/lein-ring/
-[lein-ring-README]: https://github.com/weavejester/lein-ring/blob/master/README.md
+The easiest way is to use the [lein-ring][1] plugin for [Leiningen][2]. To use it, first add it as a development dependency to your `project.clj` file:
 
 ```clojure
 :dev-dependencies [[lein-ring "0.4.0"]]
 ```
 
-You also need to add a new `ring` key, which specifies your Ring handler function, like this:
+And run the following shell command to download and install that dependency:
 
-```clojure
-:ring {:handler hello-world.core/handler}))
+```bash
+lein deps
 ```
 
-Now run the command `lein ring server` to start the web server. For more information, see Lein-Ring's [README][lein-ring-README].
-
-# Using middleware
-
-Another solution is to use [wrap-reload][wrap-reload] from the ring-devel library. It reloads selected libraries before each request. Update your `project.clj` to include ring-devel as a dependency:
-
-[wrap-reload]: http://mmcgrana.github.com/ring/middleware.reload-api.html#ring.middleware.reload/wrap-reload
+Then add the following key to the end of your `project.clj` file:
 
 ```clojure
-:dev-dependencies [[ring/ring-devel "0.3.5"]]
+:ring {:handler your-app.core/handler}))
 ```
 
-Next you need to wrap your handler function using wrap-reload. It takes a handler and a list of namespaces to be reloaded. You need to pass the handler inside a var. For example, here's an adapted version of the [[Getting Started]] tutorial:
+This tells the lein-ring plugin where your main Ring handler is, so replace `your-app.core/handler` with the namespace and symbol of your own handler function.
 
-```clojure
-(ns hello-world.core
-  (:use ring.middleware.reload))
+When you've done that, you can start a new server at the command line with:
 
-(defn handler [request]
-    {:status 200
-     :headers {"Content-Type" "text/html"}
-     :body "Hello World"})
-
-(def app
-  (wrap-reload #'handler '(hello-world.core)))
+```bash
+lein ring server
 ```
 
-Run it from the REPL:
+The server will automatically reload any modified files in your source directory.
+
+[1]: https://github.com/weavejester/lein-ring
+[2]: https://github.com/technomancy/leiningen
+
+
+### 2. Using Ring-Serve
+
+If you're using an integrated environment, like Emacs with SLIME, you may want to start your development server inside your development environment. This will give you the ability to set break points and step through your code.
+
+The [ring-serve][3] library provides a function to make this easy to do. First, add ring-serve as a development dependency to your `project.clj` file:
 
 ```clojure
-=> (use 'ring.adapter.jetty)
-=> (use 'hello-world.core)
-=> (run-jetty app {:port 3000})
+:dev-dependencies [[ring-serve "0.1.0"]]
+```
+
+Then download and install the dependency with the following shell command:
+
+```bash
+lein deps
+```
+
+You can now start a new development server at the REPL using the `ring.util.serve/serve` function:
+
+```clojure
+user> (require 'your-app.core/handler)
+nil
+user> (use 'ring.util.serve)
+nil
+user> (serve your-app.core/handler)
+Started web server on port 3000
+```
+
+[3]: https://github.com/weavejester/ring-serve
+
+### 3. Manually
+
+If you don't want to use the aforementioned tools, you can set things up manually. This option is for more advanced users who know what they're doing.
+
+Ensure that:
+
+* Your Ring adapter is running in a background thread so it doesn't block your REPL.
+* Your handler function is wrapped in a var, so it will be updated when you reload the namespace.
+
+For example:
+
+```clojure
+(future (run-jetty #'my-handler {:port 8080}))
 ```
