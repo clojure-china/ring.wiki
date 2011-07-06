@@ -2,7 +2,7 @@ Ring is composed of functions and maps.
 
 ### Request and response
 
-Maps are used represent the HTTP request and response. Additional keys can be added to these maps by using middleware.
+Maps are used to represent the HTTP request and response. Additional keys can be added to these maps by using middleware.
 
 * [[Request keys]]
 * [[Response keys]]
