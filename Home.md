@@ -4,5 +4,5 @@ Ring is a web server abstraction layer for Clojure, similar to Rack in Ruby, or 
 * [[Concepts]]
 * [[Interactive Development]]
 * [[API|http://mmcgrana.github.com/ring]]
-* [[Libraries]]
+* [[Third-Party Libraries]]
 * [[Examples]]
