@@ -7,7 +7,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Getting Started]]
 * [[Why Use Ring?]]
 * [[Concepts]]
-* [[Standard Library]]
+* [[Parameters]]
 * [[Interactive Development]]
 * [[API|http://mmcgrana.github.com/ring]]
 * [[Third-Party Libraries]]
