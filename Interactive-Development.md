@@ -2,12 +2,12 @@ When developing with Ring, you may find yourself wanting to reload your source f
 
 There are three ways of doing this:
 
-### 1. Using Lein-Ring
+### I. Using Lein-Ring
 
 The easiest way is to use the [lein-ring][1] plugin for [Leiningen][2]. To use it, first add it as a development dependency to your `project.clj` file:
 
 ```clojure
-:dev-dependencies [[lein-ring "0.4.0"]]
+:dev-dependencies [[lein-ring "0.4.5"]]
 ```
 
 And run the following shell command to download and install that dependency:
@@ -36,7 +36,7 @@ The server will automatically reload any modified files in your source directory
 [2]: https://github.com/technomancy/leiningen
 
 
-### 2. Using Ring-Serve
+### II. Using Ring-Serve
 
 If you're using an integrated environment, like Emacs with SLIME, you may want to start your development server inside your development environment. This will give you the ability to set break points and step through your code.
 
@@ -65,7 +65,7 @@ Started web server on port 3000
 
 [3]: https://github.com/weavejester/ring-serve
 
-### 3. Manually
+### III. Manually
 
 If you don't want to use the aforementioned tools, you can set things up manually. This option is for more advanced users who know what they're doing.
 
