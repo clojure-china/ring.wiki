@@ -5,6 +5,7 @@ Ring is a low-level interface and library for building web applications in the [
 [3]: http://wsgi.org/wsgi/
 
 * [[Getting Started]]
+* [[Why Use Ring?]]
 * [[Concepts]]
 * [[Standard Library]]
 * [[Interactive Development]]
