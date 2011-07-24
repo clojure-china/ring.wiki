@@ -8,7 +8,8 @@
 * [Compojure](http://github.com/weavejester/compojure/wiki): A concise DSL to generate Ring handler functions
 * [Moustache](http://github.com/cgrand/moustache): A micro DSL to wire Ring handlers and middlewares
 * [fjord](http://github.com/notifymd/fjord): A minimal Ring app framework
-* [clocks](http://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scriptjure
+* [clocks](http://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture[](
+* [Ringfinger](https://github.com/myfreeweb/ringfinger): Fun, fast, secure web development on top of Clojure/Ring. RESTful resources with multiple outputs (HTML, XML, JSON), database and email abstraction, pre-made authorization system (form-based + HTTP Basic), security middleware, etc.
 
 ## Middleware
 
