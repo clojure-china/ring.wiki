@@ -24,6 +24,7 @@
 * [ring-persistent-cookies](https://github.com/joodie/ring-persistent-cookies): Set persistent cookies with specified expiration date.
 * [session-expiry](https://github.com/hozumi/session-expiry): Middleware for setting session timeout
 * [ring-partial-content](https://github.com/remvee/ring-partial-content): Middleware for handling partial content requests
+* [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 
 ## Session Stores
 
@@ -35,14 +36,16 @@
 
 * [lein-ring](https://github.com/weavejester/lein-ring): Leiningen plugin for Ring
 
+## Testing
+
+* [ring-mock](https://github.com/weavejester/ring-mock): Generate mock request maps for testing Ring applications
+
 ## Utilities
 
 * [Sandbar](https://github.com/brentonashworth/sandbar/wiki): Higher level abstractions for Compojure and Ring
 * [graft](https://github.com/hiredman/graft): Translate URIs to functions for Ring
 * [Clout](https://github.com/weavejester/clout): HTTP route matching for Ring request maps
-* [ring-mock](https://github.com/weavejester/ring-mock): Generate mock request maps for testing Ring applications
 * [ring-serve](https://github.com/weavejester/ring-serve): Library for running a development web server in the REPL
-* [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 * [ring-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
 * [necessary-evil](https://github.com/brehaut/necessary-evil): A library for XML-RPC servers and client requests.
 * [atompub](https://github.com/mattdw/atompub): A library for Atom syndication (feeds) and the Atom Publishing Protocol for weblog editing and similar.
