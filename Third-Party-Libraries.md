@@ -10,6 +10,7 @@
 * [fjord](https://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](https://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture
 * [Ringfinger](https://github.com/myfreeweb/ringfinger): RESTful resources with multiple outputs (HTML, XML, JSON), database and email abstraction, pre-made authorization system (form-based + HTTP Basic), security middleware, etc.
+* [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.
 
 ## Middleware
 
