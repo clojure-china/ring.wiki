@@ -1,0 +1,1 @@
+The `ring.util.response` namespace contains functions for creating Ring response maps (see [[Concepts]]).
