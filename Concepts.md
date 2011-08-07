@@ -1,3 +1,10 @@
+A web application developed for Ring consists of four components:
+
+* Handler
+* Request
+* Response
+* Middleware
+
 ## Handlers
 
 Handlers are functions that define your web application. They take one argument, a map representing a HTTP request, and return a map representing the HTTP response.
