@@ -39,7 +39,8 @@ And to return static files or resources:
 => {:status 200
     :headers {}
     :body (io/file "public/readme.html")}
-
+```
+```clojure
 (resource-response "readme.html" {:root "public"})
 
 => {:status 200
