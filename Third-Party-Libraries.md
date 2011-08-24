@@ -26,7 +26,7 @@
 * [session-expiry](https://github.com/hozumi/session-expiry): Middleware for setting session timeout
 * [ring-partial-content](https://github.com/remvee/ring-partial-content): Middleware for handling partial content requests
 * [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
-* [ring-middleware-format](https://github.com/ngrunwald/ring-middleware-format): Ring middleware for parsing parameters and emitting responses in JSON or other formats
+* [ring-middleware-format](https://github.com/ngrunwald/ring-middleware-format): Middleware for parsing parameters and emitting responses in JSON or other formats
 
 ## Session Stores
 
