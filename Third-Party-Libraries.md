@@ -2,6 +2,7 @@
 
 * [ring-netty-adapter](https://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](https://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter 
+* [ring-finagle-adapter](https://github.com/sprsquish/ring-finagle-adapter): Finagle adapter
 
 ## Frameworks
 
@@ -27,6 +28,7 @@
 * [ring-partial-content](https://github.com/remvee/ring-partial-content): Middleware for handling partial content requests
 * [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 * [ring-middleware-format](https://github.com/ngrunwald/ring-middleware-format): Middleware for parsing parameters and emitting responses in JSON or other formats
+* [ring-ostrich](https://github.com/sprsquish/ring-ostrich): Expose Ostrich stats
 
 ## Session Stores
 
