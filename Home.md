@@ -9,6 +9,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Concepts]]
 * [[Creating Responses]]
 * [[Content Types]]
+* [[Static Resources]]
 * [[Parameters]]
 * [[Cookies]]
 * [[Sessions]]
