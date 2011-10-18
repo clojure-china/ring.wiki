@@ -25,9 +25,28 @@ When applied to a handler, the parameter middleware adds three new keys to the r
 - `:form-params`  A map of parameters from submitted form data
 - `:params`       A merged map of all parameters
 
-Usually you'll only want to use the `:params` key, but the other keys are there if you need to distinguish between a parameter passed via the query string, and one passed via a POSTed HTML form.
+For example, if you have a request that looks a little like this:
 
-The parameters keys are always strings. The values are either strings, if there is only one value associated with the parameter name, or vectors, if there is more than one name/value pair with the same name.
+```clojure
+{:http-method :get
+ :uri "/search"
+ :query-string "q=clojure"}
+```
+
+Then the `wrap-params` middleware will modify the request into:
+
+```clojure
+{:http-method :get
+ :uri "/search"
+ :query-string "q=clojure"
+ :query-params {"q" "clojure"}
+ :form-params {}
+ :params {"q" "clojure"}}
+```
+
+Usually you'll only want to use the `:params` key, but the other keys are there in case you need to distinguish between a parameter passed via the query string, and one passed via a POSTed HTML form.
+
+The parameters keys are strings, and the values are either strings, if there is only one value associated with the parameter name, or vectors, if there is more than one name/value pair with the same name.
 
 For example, if you had a URL like:
 
