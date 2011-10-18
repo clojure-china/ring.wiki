@@ -14,16 +14,16 @@ It does not provide support for file uploads, which is handled by the `wrap-mult
 
 The `wrap-params` function accepts an optional map of options. There's currently only one recognized key:
 
-- `:encoding`
+- `:encoding` -
   The character encoding of the parameters. Defaults to the request
   character encoding, or "UTF-8" if no request character encoding is
   set.
 
 When applied to a handler, the parameter middleware adds three new keys to the request map:
 
-- `:query-params` A map of parameters from the query string
-- `:form-params`  A map of parameters from submitted form data
-- `:params`       A merged map of all parameters
+- `:query-params` - A map of parameters from the query string
+- `:form-params`  - A map of parameters from submitted form data
+- `:params`       - A merged map of all parameters
 
 For example, if you have a request that looks a little like this:
 
