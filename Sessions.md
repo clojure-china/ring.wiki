@@ -19,5 +19,5 @@ To change the session data, you can add a `:session` key to the response that co
 (defn handler [{session :session}]
   (let [count (:count session 0)]
     (-> (response (str "You accessed this page " count " times."))
-        (assoc-in [:session :count] (inc count)))))
+        (assoc :session (assoc session :count (inc count)))))
 ```
