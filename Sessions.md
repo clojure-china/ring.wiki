@@ -17,7 +17,8 @@ To change the session data, you can add a `:session` key to the response that co
 
 ```clojure
 (defn handler [{session :session}]
-  (let [count (:count session 0)]
+  (let [count   (:count session 0)
+        session (assoc session :count (inc count))]
     (-> (response (str "You accessed this page " count " times."))
-        (assoc :session (assoc session :count (inc count)))))
+        (assoc :session session))))
 ```
