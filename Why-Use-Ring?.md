@@ -15,7 +15,7 @@ applications in Clojure. Higher level frameworks such as [Compojure][3],
 
 Even though Ring provides only a low-level interface, it is useful to
 understand how it works even if you plan to use a higher-level
-interface. Without a basic understanding Ring, you cannot write
+interface. Without a basic understanding of Ring, you cannot write
 middleware, and you may find debugging your application more
 difficult.
 
