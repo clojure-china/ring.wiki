@@ -23,6 +23,22 @@ To change the session data, you can add a `:session` key to the response that co
         (assoc :session session))))
 ```
 
+Often you'll want to control how long the session cookie exists on the user's browser. You can alter the session cookie's attributes using the `:cookie-attrs` option:
+
+```clojure
+(def app
+  (wrap-session handler {:cookie-attrs {:max-age 3600}))
+```
+
+In this case, the cookie's maximum lifespan is set to 3600 seconds, or 1 hour.
+
+You can also use this to ensure that session cookies for sites secured with HTTPS are not leaked through HTTP:
+
+```clojure
+(def app
+  (wrap-session handler {:cookie-attrs {:secure true}}))
+```
+
 ## Session Stores
 
 Session data is saved in session stores. There are two stores included in Ring:
@@ -36,7 +52,7 @@ By default, Ring stores session data in memory, but this can be overridden with 
 (use 'ring.middleware.session.cookie)
 
 (def app
-  (wrap-session your-handler {:store (cookie-store)})
+  (wrap-session handler {:store (cookie-store)})
 ```
 
 You can write your own session store by implementing the `ring.middleware.session.store/SessionStore` protocol:
