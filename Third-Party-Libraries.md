@@ -35,6 +35,7 @@
 * [mongodb-session](https://github.com/hozumi/mongodb-session): Http sessions into mongodb
 * [ring-session-riak](https://github.com/ossareh/ring-session-riak): Http sessions stored in riak
 * [rrss](https://github.com/paraseba/rrss): Redis session store
+* [ring-session-memcached](https://github.com/killme2008/ring-session-memcached): Http sessions stored in memcached
 
 ## Leiningen Plugins
 
