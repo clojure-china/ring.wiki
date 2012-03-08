@@ -30,6 +30,7 @@
 * [ring-middleware-format](https://github.com/ngrunwald/ring-middleware-format): Middleware for parsing parameters and emitting responses in JSON or other formats
 * [ring-ostrich](https://github.com/sprsquish/ring-ostrich): Expose Ostrich stats
 * [dieter](https://github.com/edgecase/dieter): Asset pipeline middleware, inspired by Ruby Sprockets
+* [ring-request-headers](https://github.com/rapala/ring-request-headers-middleware): Parse request headers
 
 ## Session Stores
 
