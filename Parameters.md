@@ -1,4 +1,4 @@
-URL-encoded parameters are the primary way browsers pass values to web applications. They are send when a user submits a form, and are usually used for things like pagination.
+URL-encoded parameters are the primary way browsers pass values to web applications. They are sent when a user submits a form, and are usually used for things like pagination.
 
 Because Ring is a low level interface, it does not support parameters unless you apply the correct middleware:
 
