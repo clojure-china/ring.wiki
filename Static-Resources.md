@@ -34,4 +34,4 @@ Often you'll want to combine `wrap-file` or `wrap-resource` with the `wrap-file-
 
 The `wrap-file-info` middleware checks the modification dates and the file extension of the file, adding `Content-Type` and `Last-Modified` headers. This makes sure the browser knows the type of the file being served, and doesn't re-request the file if its already in the browser's cache.
 
-Not that the `wrap-file-info` middleware needs to wrap around (i.e. come after) the `wrap-resource` or `wrap-file` functions.
+Note that the `wrap-file-info` middleware needs to wrap around (i.e. come after) the `wrap-resource` or `wrap-file` functions.
