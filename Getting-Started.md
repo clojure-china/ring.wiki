@@ -11,14 +11,8 @@ Add ring-core and ring-jetty-adapter as a dependencies in `project.clj`.
 (defproject hello-world "1.0.0-SNAPSHOT"
   :description "FIXME: write"
   :dependencies [[org.clojure/clojure "1.2.1"]
-                 [ring/ring-core "1.0.0"]
-                 [ring/ring-jetty-adapter "1.0.0"]])
-```
-
-Use Leiningen to download the new dependencies.
-
-```bash
-$ lein deps
+                 [ring/ring-core "1.0.2"]
+                 [ring/ring-jetty-adapter "1.0.2"]])
 ```
 
 Next, edit `src/hello_world/core.clj` and add a basic handler.
@@ -46,4 +40,4 @@ Then at the REPL, run the Jetty adapter with your handler.
 => (run-jetty handler {:port 3000})
 ```
 
-A web server will now be running at: [[http://localhost:3000/]]
+A web server will now be running at: <http://localhost:3000/>
