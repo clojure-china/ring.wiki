@@ -121,8 +121,8 @@ The threading macro (`->`) can be used to chain middleware together:
 (def app
   (-> handler
       (wrap-content-type "text/html")
-      (wrap-params)
-      (wrap-keyword-params)))
+      (wrap-keyword-params)
+      (wrap-params)))
 ```
 
 Middleware is used often in Ring, and is used to provide much of its functionality beyond handling raw HTTP requests. Parameters, sessions, and file uploading is all handled by middleware in the Ring standard library.
