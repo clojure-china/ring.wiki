@@ -52,7 +52,7 @@ By default, Ring stores session data in memory, but this can be overridden with 
 (use 'ring.middleware.session.cookie)
 
 (def app
-  (wrap-session handler {:store (cookie-store)})
+  (wrap-session handler {:store (cookie-store {:key "a 16-byte secret"})})
 ```
 
 You can write your own session store by implementing the `ring.middleware.session.store/SessionStore` protocol:
