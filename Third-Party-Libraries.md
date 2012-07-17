@@ -26,7 +26,6 @@
 * [ring-persistent-cookies](https://github.com/joodie/ring-persistent-cookies): Set persistent cookies with specified expiration date.
 * [session-expiry](https://github.com/hozumi/session-expiry): Middleware for setting session timeout
 * [ring-partial-content](https://github.com/remvee/ring-partial-content): Middleware for handling partial content requests
-* [ring-reload-modified](https://github.com/weavejester/ring-reload-modified): Middleware that automatically reloads modified source files
 * [ring-middleware-format](https://github.com/ngrunwald/ring-middleware-format): Middleware for parsing parameters and emitting responses in JSON or other formats
 * [ring-ostrich](https://github.com/sprsquish/ring-ostrich): Expose Ostrich stats
 * [dieter](https://github.com/edgecase/dieter): Asset pipeline middleware, inspired by Ruby Sprockets
