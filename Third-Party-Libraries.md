@@ -56,3 +56,4 @@
 * [ring-java-servlet](https://github.com/laurentpetit/ring-java-servlet): Generic servlet for using ring without AOT (only declare servlets in web.xml)
 * [necessary-evil](https://github.com/brehaut/necessary-evil): A library for XML-RPC servers and client requests.
 * [atompub](https://github.com/mattdw/atompub): A library for Atom syndication (feeds) and the Atom Publishing Protocol for weblog editing and similar.
+* [ring.velocity](https://github.com/killme2008/ring.velocity): A Clojure library designed to render velocity templates for ring in clojure.
