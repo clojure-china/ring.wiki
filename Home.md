@@ -2,7 +2,7 @@ Ring is a low-level interface and library for building web applications in the [
 
 [1]: http://clojure.org/
 [2]: http://rack.rubyforge.org/
-[3]: http://wsgi.org/wsgi/
+[3]: http://wsgi.readthedocs.org/
 
 * [[Getting Started]]
 * [[Why Use Ring?]]
