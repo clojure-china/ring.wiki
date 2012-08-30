@@ -17,7 +17,7 @@
 
 * [ring-basic-authentication](https://github.com/remvee/ring-basic-authentication): Middleware for enforcing basic auth
 * [ring-json-params](https://github.com/mmcgrana/ring-json-params): Middleware for parsing JSON into params
-* [ring-gzip-middleware](https://github.com/mikejs/ring-gzip-middleware): Middleware for gzip'ing response bodies
+* [ring-gzip-middleware](https://github.com/amalloy/ring-gzip-middleware): Middleware for gzip'ing response bodies
 * [ring-etag-middleware](https://github.com/mikejs/ring-etag-middleware): Middleware for handling etag'ing and sending appropriate 304 responses
 * [ring-upload-progress](https://github.com/joodie/ring-upload-progress): Middleware for parsing multipart uploads and proving progress feedback
 * [hoptoad](https://github.com/alandipert/hoptoad): Middleware for sending exceptions to Hoptoad
