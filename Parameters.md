@@ -55,7 +55,7 @@ For example, if you had a URL like:
 Then your parameter map would look like:
 
 ```clojure
-{"x" => "hello"}
+{"x" "hello"}
 ```
 
 But if you have multiple parameters with the same name:
@@ -65,5 +65,5 @@ But if you have multiple parameters with the same name:
 Then your parameter map would look like:
 
 ```clojure
-{"x" => ["hello", "world"]}
+{"x" ["hello", "world"]}
 ```
