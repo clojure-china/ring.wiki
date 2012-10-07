@@ -27,7 +27,7 @@ Often you'll want to control how long the session cookie exists on the user's br
 
 ```clojure
 (def app
-  (wrap-session handler {:cookie-attrs {:max-age 3600}))
+  (wrap-session handler {:cookie-attrs {:max-age 3600}}))
 ```
 
 In this case, the cookie's maximum lifespan is set to 3600 seconds, or 1 hour.
