@@ -23,6 +23,14 @@ To change the session data, you can add a `:session` key to the response that co
         (assoc :session session))))
 ```
 
+To delete the session entirely, set the `:session` key on the response to `nil`:
+
+```clojure
+(defn handler [request]
+  (-> (response "Session deleted.")
+      (assoc :session nil)))
+```
+
 Often you'll want to control how long the session cookie exists on the user's browser. You can alter the session cookie's attributes using the `:cookie-attrs` option:
 
 ```clojure
