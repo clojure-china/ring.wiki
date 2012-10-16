@@ -7,7 +7,7 @@ There are three ways of doing this:
 The easiest way is to use the [lein-ring][1] plugin for [Leiningen][2]. To use it, first add it as a development dependency to your `project.clj` file:
 
 ```clojure
-:plugins [[lein-ring "0.7.4"]]
+:plugins [[lein-ring "0.7.5"]]
 ```
 
 And run the following shell command to download and install that dependency:
