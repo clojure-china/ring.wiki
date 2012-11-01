@@ -1,4 +1,4 @@
-You can create Ring response maps manually (see [[Concepts]]), but the [ring.util.response][1] namespace contains a number of useful function to make this task easier.
+You can create Ring response maps manually (see [[Concepts]]), but the [ring.util.response][1] namespace contains a number of useful functions to make this task easier.
 
 The `response` function creates a basic "200 OK" response:
 
