@@ -1,6 +1,7 @@
 ## Adapters
 
 * [ring-httpcore-adapter](https://github.com/mmcgrana/ring-httpcore-adapter): Apache HttpCore adapter
+* [ring-simpleweb-adapter](https://github.com/netmelody/ring-simpleweb-adapter): SimpleWeb adapter
 * [ring-netty-adapter](https://github.com/datskos/ring-netty-adapter): Netty adapter
 * [ring-mongrel2-adapter](https://github.com/mikejs/ring-mongrel2-adapter): Mongrel2 adapter 
 * [ring-finagle-adapter](https://github.com/sprsquish/ring-finagle-adapter): Finagle adapter
