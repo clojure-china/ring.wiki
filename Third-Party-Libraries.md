@@ -32,6 +32,7 @@
 * [ring-ostrich](https://github.com/sprsquish/ring-ostrich): Expose Ostrich stats
 * [dieter](https://github.com/edgecase/dieter): Asset pipeline middleware, inspired by Ruby Sprockets
 * [ring-request-headers](https://github.com/rapala/ring-request-headers-middleware): Parse request headers
+* [ring.middleware.logger](https://github.com/pjlegato/ring.middleware.logger): Log all requests that go through Ring
 
 ## Session Stores
 
