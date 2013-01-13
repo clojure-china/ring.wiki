@@ -43,7 +43,7 @@ If you're using an integrated environment, like Emacs with SLIME, you may want t
 The [ring-serve][3] library provides a function to make this easy to do. First, add ring-serve as a development dependency to your `project.clj` file:
 
 ```clojure
-:dev-dependencies [[ring-serve "0.1.1"]]
+:dev-dependencies [[ring-serve "0.1.2"]]
 ```
 
 Then download and install the dependency with the following shell command:
