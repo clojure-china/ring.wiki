@@ -7,7 +7,7 @@ Session data is passed via the request map on the `:session` key. The following 
      'ring.util.response)
 
 (defn handler [{session :session}]
-  (response (str "Hello " (:username session)))
+  (response (str "Hello " (:username session))))
 
 (def app
   (wrap-session handler))
