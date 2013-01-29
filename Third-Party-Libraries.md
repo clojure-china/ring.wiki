@@ -1,5 +1,6 @@
 ## Adapters
 
+* [http-kit](https://github.com/http-kit/http-kit): Written from scratch for Ring
 * [ring-httpcore-adapter](https://github.com/mmcgrana/ring-httpcore-adapter): Apache HttpCore adapter
 * [ring-simpleweb-adapter](https://github.com/netmelody/ring-simpleweb-adapter): SimpleWeb adapter
 * [ring-netty-adapter](https://github.com/datskos/ring-netty-adapter): Netty adapter
@@ -12,7 +13,6 @@
 * [Moustache](https://github.com/cgrand/moustache): A micro DSL to wire Ring handlers and middlewares
 * [fjord](https://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](https://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture
-* [Ringfinger](https://github.com/myfreeweb/ringfinger): RESTful resources with multiple outputs (HTML, XML, JSON), database and email abstraction, pre-made authorization system (form-based + HTTP Basic), security middleware, etc.
 * [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.
 
 ## Middleware
@@ -33,6 +33,7 @@
 * [dieter](https://github.com/edgecase/dieter): Asset pipeline middleware, inspired by Ruby Sprockets
 * [ring-request-headers](https://github.com/rapala/ring-request-headers-middleware): Parse request headers
 * [ring.middleware.logger](https://github.com/pjlegato/ring.middleware.logger): Log all requests that go through Ring
+* [ring-ratelimit](https://github.com/myfreeweb/ring-ratelimit): Rate limiting
 
 ## Session Stores
 
