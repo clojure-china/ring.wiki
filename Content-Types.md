@@ -11,7 +11,7 @@ So if a user accessed a stylesheet at:
 
     http://example.com/style/screen.css
 
-Then the contet-type middleware would add the following header:
+Then the content-type middleware would add the following header:
 
     Content-Type: text/css
 
