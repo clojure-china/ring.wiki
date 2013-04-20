@@ -5,7 +5,7 @@ Ring is a low-level interface and library for building web applications in the [
 [3]: http://wsgi.readthedocs.org/
 
 * [[Getting Started]] Add dependencies of ring ---> defn route
-* [[Why Use Ring?]]
+* [[Why Use Ring?]] Provides low level interfaces.\Common basis of higher level 
 * [[Concepts]]
 * [[Creating Responses]]
 * [[Static Resources]]  wrap-file\wrap-resource\wrap-file-into\
