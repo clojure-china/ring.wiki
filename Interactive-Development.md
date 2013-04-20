@@ -19,7 +19,7 @@ lein deps
 Then add the following key to the end of your `project.clj` file:
 
 ```clojure
-:ring {:handler your-app.core/handler}))
+:ring {:handler your-app.core/handler}
 ```
 
 This tells the lein-ring plugin where your main Ring handler is, so replace `your-app.core/handler` with the namespace and symbol of your own handler function.
