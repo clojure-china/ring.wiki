@@ -7,7 +7,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Getting Started]] Add dependencies of ring ---> defn route
 * [[Why Use Ring?]] Provides low level interfaces.\Common basis of higher level frameworks
 * [[Concepts]] Handler\Request\Response\Middleware
-* [[Creating Responses]]
+* [[Creating Responses]] response\redirect\file-response\resource-response
 * [[Static Resources]]  wrap-file\wrap-resource\wrap-file-into\
 * [[Content Types]]
 * [[Parameters]]
