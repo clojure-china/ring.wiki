@@ -35,6 +35,7 @@
 * [ring-request-headers](https://github.com/rapala/ring-request-headers-middleware): Parse request headers
 * [ring.middleware.logger](https://github.com/pjlegato/ring.middleware.logger): Log all requests that go through Ring
 * [ring-ratelimit](https://github.com/myfreeweb/ring-ratelimit): Rate limiting
+* [ring-rewrite](https://github.com/ebaxt/ring-rewrite): Define and apply rewrite rules
 
 ## Session Stores
 
