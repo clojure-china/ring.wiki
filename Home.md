@@ -13,7 +13,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Parameters]]  ring.middleware.params/wrap-params
 * [[Cookies]] ring.middleware.cookies/wrap-cookies
 * [[Sessions]] key :session /wrap-session
-* [[File Uploads]]
+* [[File Uploads]] wrap-multipart-params
 * [[Interactive Development]]
 * [[API|http://mmcgrana.github.com/ring]]
 * [[Third-Party Libraries]]
