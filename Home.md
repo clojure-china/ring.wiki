@@ -15,7 +15,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Sessions]] key :session /wrap-session
 * [[File Uploads]] wrap-multipart-params
 * [[Interactive Development]] Lein-Ring / Ring-Server
-* [[API|http://mmcgrana.github.com/ring]]  Ring的官方API
-* [[Third-Party Libraries]] 第三方组件
-* [[Benchmarks]] ???怎么用
+* [[API|http://mmcgrana.github.com/ring]]
+* [[Third-Party Libraries]]
+* [[Benchmarks]]
 * [[Examples]]
