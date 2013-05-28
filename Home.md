@@ -4,17 +4,17 @@ Ring is a low-level interface and library for building web applications in the [
 [2]: http://rack.rubyforge.org/
 [3]: http://wsgi.readthedocs.org/
 
-* [[Getting Started]]     Add dependencies of ring ---> defn route
-* [[Why Use Ring?]]       Provides low level interfaces.\Common basis of higher level frameworks
-* [[Concepts]]            Handler\Request\Response\Middleware
-* [[Creating Responses]]  response\redirect\file-response\resource-response
-* [[Static Resources]]    wrap-file\wrap-resource\wrap-file-into\
-* [[Content Types]]       wrap-content-type
-* [[Parameters]]  ring.middleware.params/wrap-params
-* [[Cookies]] ring.middleware.cookies/wrap-cookies
-* [[Sessions]] key :session /wrap-session
-* [[File Uploads]] wrap-multipart-params
-* [[Interactive Development]] Lein-Ring / Ring-Server
+* [[Getting Started]]
+* [[Why Use Ring?]]
+* [[Concepts]]
+* [[Creating Responses]]
+* [[Static Resources]]
+* [[Content Types]]
+* [[Parameters]]
+* [[Cookies]]
+* [[Sessions]]
+* [[File Uploads]]
+* [[Interactive Development]]
 * [[API|http://mmcgrana.github.com/ring]]
 * [[Third-Party Libraries]]
 * [[Benchmarks]]
