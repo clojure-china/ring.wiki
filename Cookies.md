@@ -25,7 +25,6 @@ As well as setting the value of the cookie, you can also set additional attribut
 
 * `:domain` - restrict the cookie to a specific domain
 * `:path` - restrict the cookie to a specific path
-* `:port` - restrict the cookie to a specific port
 * `:secure` - restrict the cookie to HTTPS URLs if true
 * `:http-only` - restrict the cookie to HTTP if true (not accessible via e.g. JavaScript)
 * `:max-age` - the number of seconds until the cookie expires
