@@ -1,6 +1,6 @@
 Sessions in Ring work a little differently than you might expect, because Ring attempts to be functional when possible.
 
-Session data is passed via the request map on the `:session` key. The following example prints out the current username from the session.
+Session data is passed via the request map on the `:session` key. The following example prints out the current username from the session. {session :session} here means re-sign session to be (:session session). so that a session {:session {:username "bob"}} is now {:username "bob"}.
 
 ```clojure
 (use 'ring.middleware.session
