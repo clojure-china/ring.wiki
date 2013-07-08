@@ -10,9 +10,9 @@ Add ring-core and ring-jetty-adapter as a dependencies in `project.clj`.
 ```clojure
 (defproject hello-world "1.0.0-SNAPSHOT"
   :description "FIXME: write"
-  :dependencies [[org.clojure/clojure "1.4.0"]
-                 [ring/ring-core "1.1.8"]
-                 [ring/ring-jetty-adapter "1.1.8"]])
+  :dependencies [[org.clojure/clojure "1.5.1"]
+                 [ring/ring-core "1.2.0"]
+                 [ring/ring-jetty-adapter "1.2.0"]])
 ```
 
 Next, edit `src/hello_world/core.clj` and add a basic handler.
