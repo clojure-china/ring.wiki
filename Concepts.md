@@ -89,7 +89,7 @@ The response map is created by the handler, and contains three keys:
     The contents of the referenced file is sent to the client.
 
   - `InputStream`
-    The contents of the stream is sent to the file. When the stream is exhausted, the stream is closed.
+    The contents of the stream is sent to the client. When the stream is exhausted, the stream is closed.
 
 ## Middleware
 
