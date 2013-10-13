@@ -12,7 +12,7 @@ This adds the `:cookies` key to the request map, which will contain a map of coo
 {"username" {:value "alice"}}
 ```
 
-To set the a cookie, you add a `:cookies` key to the response map:
+To set a cookie, you add a `:cookies` key to the response map:
 
 ```clojure
 {:status 200
