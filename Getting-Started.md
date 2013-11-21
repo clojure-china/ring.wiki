@@ -15,6 +15,11 @@ Add ring-core and ring-jetty-adapter as a dependencies in `project.clj`.
                  [ring/ring-jetty-adapter "1.2.0"]])
 ```
 
+Download dependencies.
+
+```bash
+$ lein deps
+```
 Next, edit `src/hello_world/core.clj` and add a basic handler.
 
 ```clojure
