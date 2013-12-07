@@ -20,18 +20,22 @@ If you're using a Clojure build tool like Leiningen or Cake, then the non-source
 
 So in the above example, files placed in the "resources/public" directory will in the public directory will be served up as static files.
 
-Often you'll want to combine `wrap-file` or `wrap-resource` with the `wrap-file-info` middleware:
+Often you'll want to combine `wrap-file` or `wrap-resource` with other middleware, usually `wrap-content-type` and `wrap-not-modified`:
 
 ```clojure
 (use 'ring.middleware.resource
-     'ring.middleware.file-info)
+     'ring.middleware.content-type
+     'ring.middleware.not-modified)
 
 (def app
   (-> your-handler
       (wrap-resource "public")
-      (wrap-file-info)))
+      (wrap-content-type)
+      (wrap-not-modified))
 ```
 
-The `wrap-file-info` middleware checks the modification dates and the file extension of the file, adding `Content-Type` and `Last-Modified` headers. This makes sure the browser knows the type of the file being served, and doesn't re-request the file if its already in the browser's cache.
+The `wrap-content-type` middleware chooses a content-type based on the file extension. For instance, a file called `hello.txt` would get a content-type of `text/plain`.
 
-Note that the `wrap-file-info` middleware needs to wrap around (i.e. come after) the `wrap-resource` or `wrap-file` functions.
+The `wrap-not-modified` middleware checks the `Last-Modified` header on the response against the `If-Modified-Since` header on the request. This saves bandwidth by ensuring clients don't need to download resources they've already cached.
+
+Note that this extra middleware needs to wrap around (i.e. come after) the `wrap-resource` or `wrap-file` functions.
