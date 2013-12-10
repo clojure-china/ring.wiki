@@ -24,7 +24,7 @@ The handler function can then be converted into a web application through a vari
 
 ## Requests
 
-As previously mentioned, HTTP requests are represented by Clojure maps. There are a number of <b>standard keys that will always exist</b>, but <b>requests can (and often) contain custom keys added by middleware</b>.
+As previously mentioned, HTTP requests are represented by Clojure maps. There are a number of <b>standard keys that will always exist</b>, but <b>requests can (and often do) contain custom keys added by middleware</b>.
 
 The standard keys are:
 
