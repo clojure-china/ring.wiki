@@ -7,7 +7,7 @@ A web application developed for Ring consists of four components:
 
 ## Handlers
 
-<b>Handlers are functions that define your web application. They take one argument, a map representing a HTTP request, and return a map representing the HTTP response.</b>
+Handlers are functions that define your web application. They take one argument, a map representing a HTTP request, and return a map representing the HTTP response.
 
 Let's take a look at an example:
 
@@ -24,7 +24,7 @@ The handler function can then be converted into a web application through a vari
 
 ## Requests
 
-As previously mentioned, HTTP requests are represented by Clojure maps. There are a number of <b>standard keys that will always exist</b>, but <b>requests can (and often do) contain custom keys added by middleware</b>.
+As previously mentioned, HTTP requests are represented by Clojure maps. There are a number of standard keys that will always exist, but requests can (and often do) contain custom keys added by middleware.
 
 The standard keys are:
 
