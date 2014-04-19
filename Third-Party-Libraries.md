@@ -13,7 +13,7 @@
 * [Moustache](https://github.com/cgrand/moustache): A micro DSL to wire Ring handlers and middlewares
 * [fjord](https://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](https://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture
-* [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.
+* [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.  **Deprecated** in favor of [lib-noir](https://github.com/noir-clojure/lib-noir)
 * [Swaggerator](https://github.com/myfreeweb/swaggerator): A REST API framework that supports Hypermedia and Swagger
 
 ## Middleware
@@ -36,6 +36,7 @@
 * [ring.middleware.logger](https://github.com/pjlegato/ring.middleware.logger): Log all requests that go through Ring
 * [ring-ratelimit](https://github.com/myfreeweb/ring-ratelimit): Rate limiting
 * [ring-rewrite](https://github.com/ebaxt/ring-rewrite): Define and apply rewrite rules
+* [lib-noir](https://github.com/noir-clojure/lib-noir): A set of utilities and helpers for building ring apps
 
 ## Session Stores
 
