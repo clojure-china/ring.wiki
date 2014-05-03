@@ -44,6 +44,7 @@
 * [ring-session-riak](https://github.com/ossareh/ring-session-riak): Http sessions stored in riak
 * [rrss](https://github.com/paraseba/rrss): Redis session store
 * [ring-session-memcached](https://github.com/killme2008/ring-session-memcached): Http sessions stored in memcached
+* [enduro-session](https://github.com/simlun/enduro-session): A durable Ring session store based on [enduro](https://github.com/alandipert/enduro)'s file-atom
 
 ## Leiningen Plugins
 
