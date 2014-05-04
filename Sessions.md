@@ -47,7 +47,7 @@ You can also use this to ensure that session cookies for sites secured with HTTP
   (wrap-session handler {:cookie-attrs {:secure true}}))
 ```
 
-By default, the HttpOnly flag is set to true for session cookies, making them available only over HTTP or HTTPS. You can make cookies available to JavaScript and other non-HTTP APIs by explicitly over-riding this attribute:
+By default, the HttpOnly flag is enabled for session cookies, making them available only over HTTP or HTTPS. You can make the session cookie available to JavaScript and other non-HTTP APIs by explicitly over-riding this attribute:
 
 ```clojure
 (def app
