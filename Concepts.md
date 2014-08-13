@@ -50,6 +50,15 @@ The standard keys are:
   The HTTP request method, which is one of `:get`, `:head`,
   `:options`, `:put`, `:post`, or `:delete`.
 
+- `:headers`
+  A Clojure map of lowercase header name strings to corresponding
+  header value strings.
+
+- `:body`
+  An InputStream for the request body, if present.
+
+Previous versions of Ring also had the following keys. These are now **DEPRECATED**.
+
 - `:content-type`
   The MIME type of the request body, if known.
 
@@ -58,13 +67,6 @@ The standard keys are:
 
 - `:character-encoding`
   The name of the character encoding used in the request body, if known.
-
-- `:headers`
-  A Clojure map of lowercase header name strings to corresponding
-  header value strings.
-
-- `:body`
-  An InputStream for the request body, if present.
 
 ## Responses
 
