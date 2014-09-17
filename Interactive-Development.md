@@ -28,4 +28,4 @@ The server will automatically reload any modified files in your source directory
 
 ## Using the reloaded workflow
 
-**TODO**
+The reloaded workflow uses **components** that can be started or stopped, arranged together into a **system**. During development, the system is started in a running REPL, and when source files change, the system is shut down, the source files reloaded, and the system started once more.
