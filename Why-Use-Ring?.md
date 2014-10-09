@@ -2,7 +2,7 @@ Using Ring as the basis for your web application has a number of
 benefits:
 
 - Write your application using Clojure functions and maps
-- Run your application in a auto-reloading development server
+- Run your application in an auto-reloading development server
 - Compile your application into a Java servlet
 - Package your application into a Java war file
 - Take advantage of a large selection of pre-written middleware
