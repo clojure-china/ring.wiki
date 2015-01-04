@@ -50,4 +50,4 @@ And to return static files or resources:
 
 More information on these functions and others can be found in the [ring.util.response API documentation][1].
 
-[1]: http://mmcgrana.github.com/ring/ring.util.response.html
+[1]: http://ring-clojure.github.com/ring/ring.util.response.html
