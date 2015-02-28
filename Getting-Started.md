@@ -46,3 +46,5 @@ Then at the REPL, run the Jetty adapter with your handler.
 ```
 
 A web server will now be running at: <http://localhost:3000/>
+
+[Next: Why Use Ring?](https://github.com/ring-clojure/ring/wiki/Why-Use-Ring%3F)
