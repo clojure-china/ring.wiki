@@ -9,8 +9,8 @@ Here is an example that adds a `:user` key to the request, if there is a user ID
   (fn [request]
     (if-let [user-id (-> request :session :user-id)]
       (let [user (get-user-by-id user-id)]
-        (handler (assoc request :user user))
-        (handler request))))
+        (handler (assoc request :user user)))
+      (handler request))))
 ```
 
 The `get-user-by-id` function will depend on how the application stores user information.
