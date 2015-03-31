@@ -15,6 +15,7 @@
 * [clocks](https://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture
 * [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.  **Deprecated** in favor of [lib-noir](https://github.com/noir-clojure/lib-noir)
 * [Octohipster](https://github.com/myfreeweb/octohipster): A REST API framework that supports Hypermedia and Swagger
+* [Luminus](http://www.luminusweb.net/): A batteries included micro-framework
 
 ## Middleware
 
