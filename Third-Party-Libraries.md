@@ -46,6 +46,7 @@
 * [rrss](https://github.com/paraseba/rrss): Redis session store
 * [ring-session-memcached](https://github.com/killme2008/ring-session-memcached): Http sessions stored in memcached
 * [enduro-session](https://github.com/simlun/enduro-session): A durable Ring session store based on [enduro](https://github.com/alandipert/enduro)'s file-atom
+* [jdbc-ring-session](https://github.com/yogthos/jdbc-ring-session): A JDBC backed Ring session store
 
 ## Leiningen Plugins
 
