@@ -10,12 +10,12 @@
 ## Frameworks
 
 * [Compojure](https://github.com/weavejester/compojure/wiki): A concise DSL to generate Ring handler functions
+* [Luminus](http://www.luminusweb.net/): A batteries included micro-framework
 * [Moustache](https://github.com/cgrand/moustache): A micro DSL to wire Ring handlers and middlewares
-* [fjord](https://github.com/notifymd/fjord): A minimal Ring app framework
 * [clocks](https://github.com/boymaas/clocks): Clojure Web DSL build on top of compojure, ring and scripture
 * [Noir](http://www.webnoir.org): A micro-framework that allows you to rapidly develop websites in Clojure.  **Deprecated** in favor of [lib-noir](https://github.com/noir-clojure/lib-noir)
 * [Octohipster](https://github.com/myfreeweb/octohipster): A REST API framework that supports Hypermedia and Swagger
-* [Luminus](http://www.luminusweb.net/): A batteries included micro-framework
+
 
 ## Middleware
 
