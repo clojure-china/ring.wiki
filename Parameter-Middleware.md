@@ -1,6 +1,6 @@
 ## URL-Encoded Parameters
 
-The [[ring.middleware.params/wrap-params|https://ring-clojure.github.io/ring/ring.middleware.params.html#var-wrap-params]] middleware function adds support for url-encoded parameters.
+The [[wrap-params|https://ring-clojure.github.io/ring/ring.middleware.params.html#var-wrap-params]] middleware function adds support for url-encoded parameters.
 
 Parameters in the HTTP body and URL query string are parsed into Clojure maps. The keys and values in the map are strings. For example:
 
