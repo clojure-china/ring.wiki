@@ -9,7 +9,7 @@ To add cookie support to your Ring handler, you'll need to wrap it in the `wrap-
 This adds the `:cookies` key to the request map, which will contain a map of cookies looking something like this:
 
 ```clojure
-{"username" {:value "alice"}}
+{"session_id" {:value "session-id-hash"}}
 ```
 
 To set a cookie, you add a `:cookies` key to the response map:
@@ -17,7 +17,7 @@ To set a cookie, you add a `:cookies` key to the response map:
 ```clojure
 {:status 200
  :headers {}
- :cookies {"username" {:value "alice"}}
+ :cookies {"session_id" {:value "session-id-hash"}}
  :body "Setting a cookie."}
 ```
 
