@@ -16,7 +16,7 @@ The `wrap-params` function accepts an optional map of options. There's currently
 
 - `:encoding` -
   The character encoding of the parameters. Defaults to the request
-  character encoding, or "UTF-8" if no request character encoding is
+  character encoding, or `UTF-8` if no request character encoding is
   set.
 
 When applied to a handler, the parameter middleware adds three new keys to the request map:
