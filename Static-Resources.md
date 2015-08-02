@@ -16,9 +16,9 @@ The other is `wrap-resource`. This serves static content from the JVM classpath:
   (wrap-resource your-handler "public"))
 ```
 
-If you're using a Clojure build tool like Leiningen or Cake, then the non-source-file resources for a project are kept in the "resources" directory. Files in this directory are automatically included in jar or war files.
+If you're using a Clojure build tool like Leiningen then the non-source-file resources for a project are kept in the `resources` directory. Files in this directory are automatically included in jar or war files.
 
-So in the above example, files placed in the "resources/public" directory will be served up as static files.
+So in the above example, files placed in the `resources/public` directory will be served up as static files.
 
 Often you'll want to combine `wrap-file` or `wrap-resource` with other middleware, usually `wrap-content-type` and `wrap-not-modified`:
 
