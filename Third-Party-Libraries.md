@@ -38,6 +38,7 @@
 * [ring-ratelimit](https://github.com/myfreeweb/ring-ratelimit): Rate limiting
 * [ring-rewrite](https://github.com/ebaxt/ring-rewrite): Define and apply rewrite rules
 * [lib-noir](https://github.com/noir-clojure/lib-noir): A set of utilities and helpers for building ring apps
+* [ring-logger](https://github.com/nberger/ring-logger): Log ring requests and responses, using tools.loggging, timbre, or just anything.
 
 ## Session Stores
 
