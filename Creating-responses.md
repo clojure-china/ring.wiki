@@ -27,8 +27,8 @@ Special functions also exist to create redirects:
 (redirect "http://example.com")
 
 => {:status 302
-   :headers {"Location" "http://example.com"}
-   :body ""}
+    :headers {"Location" "http://example.com"}
+    :body ""}
 ```
 
 And to return static files or resources:
