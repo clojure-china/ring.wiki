@@ -25,7 +25,9 @@ written:
 
 ## Content Type
 
-TODO
+The [ring.util.request](https://ring-clojure.github.io/ring/ring.util.request.html) namespace defines functions for accessing some common parts of request maps.
+
+Some examples are `content-type`, `content-length`, `character-encoding`. These all take the request map as their only argument.
 
 
 ## Parameters
