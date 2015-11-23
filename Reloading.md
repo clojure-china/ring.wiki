@@ -4,7 +4,7 @@ Reloading namespaces when a source file is edited can be useful for development.
 (ns myapp
   (:require
    [compojure.core :refer [GET defroutes]]
-   [ring.middleware.reload :as reload]))
+   [ring.middleware.reload :refer [wrap-reload]]))
 
 (defroutes app
   (GET "/" [] "hello world"))
