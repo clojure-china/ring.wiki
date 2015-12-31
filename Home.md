@@ -20,3 +20,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Third-Party Libraries]]
 * [[Benchmarks]]
 * [[Examples]]
+
+### Translations
+
+* [[한국어(Korean)|https://github.com/hatemogi/ring/wiki]]
