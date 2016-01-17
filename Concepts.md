@@ -95,7 +95,7 @@ The response map is created by the handler, and contains three keys:
 
 ## Middleware
 
-Middleware are higher-level functions that add additional functionality to handlers. The first argument of a middleware function should be a handler, and its return value should be a new handler function.
+Middleware are higher-level functions that add additional functionality to handlers. The first argument of a middleware function should be a handler, and its return value should be a new handler function that will call the original handler.
 
 Here is a simple example:
 
