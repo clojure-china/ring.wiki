@@ -36,7 +36,7 @@ If you simply want to recreate the session, due to a privilege escalation for ex
 ```clojure
 (defn handler [request]
   (-> (response "Session identifier recreated")
-      (assoc :session (vary-meta (:session request) assoc :recreate)))
+      (assoc :session (vary-meta (:session request) assoc :recreate true)))
 ```
 
 Often you'll want to control how long the session cookie exists on the user's browser. You can alter the session cookie's attributes using the `:cookie-attrs` option:
