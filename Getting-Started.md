@@ -5,7 +5,7 @@ $ lein new hello-world
 $ cd hello-world
 ```
 
-Add ring-core and ring-jetty-adapter as a dependencies in `project.clj`.
+Add ring-core and ring-jetty-adapter as dependencies in `project.clj`.
 
 ```clojure
 (defproject hello-world "1.0.0-SNAPSHOT"
