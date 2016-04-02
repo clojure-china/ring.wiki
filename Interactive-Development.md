@@ -8,7 +8,7 @@ There are two common ways of developing with Ring. The easier way is to use [Lei
 The Lein-Ring plugin is the most straightforward way. To use it, first add it to your project file:
 
 ```clojure
-:plugins [[lein-ring "0.8.11"]]
+:plugins [[lein-ring "0.9.7"]]
 ```
 
 You then need to tell it where your main handler function is. You can do this by adding the following option map to your project file:
