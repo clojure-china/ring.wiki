@@ -1,4 +1,4 @@
-To add cookie support to your Ring handler, you'll need to wrap it in the `wrap-cookies` middleware:
+为了添加cookie支持到你的Ring处理器,你需要在你的`wrap-cookies`中间件中包装它:
 
 ```clojure
 (use 'ring.middleware.cookies)
@@ -6,13 +6,13 @@ To add cookie support to your Ring handler, you'll need to wrap it in the `wrap-
   (wrap-cookies your-handler))
 ```
 
-This adds the `:cookies` key to the request map, which will contain a map of cookies looking something like this:
+这会添加`:cookies` key到请求map中,这个请求map将会包含一个像这样的cookies map:
 
 ```clojure
 {"session_id" {:value "session-id-hash"}}
 ```
 
-To set a cookie, you add a `:cookies` key to the response map:
+想要设置一个cookie,你需要添加一个`:cookies` key到你的响应map:
 
 ```clojure
 {:status 200
@@ -21,16 +21,16 @@ To set a cookie, you add a `:cookies` key to the response map:
  :body "Setting a cookie."}
 ```
 
-As well as setting the value of the cookie, you can also set additional attributes:
+不但可以设置cookie的值,你也可以设置额外的属性:
 
-* `:domain` - restrict the cookie to a specific domain
-* `:path` - restrict the cookie to a specific path
-* `:secure` - restrict the cookie to HTTPS URLs if true
-* `:http-only` - restrict the cookie to HTTP if true (not accessible via e.g. JavaScript)
-* `:max-age` - the number of seconds until the cookie expires
-* `:expires` - a specific date and time the cookie expires
+* `:domain` - 限制cookie到一个特殊的域
+* `:path` - 限制cookie到一个特殊的路径
+* `:secure` - 限制cookie到HTTPS URLS,如果为true的话
+* `:http-only` - 限制cookie到HTTP,如果为true的话(不可通过 例如:javascript 访问)
+* `:max-age` - 设置cookie到期的秒数
+* `:expires` - 设置一个特殊的cookie到期日期和时间
 
-So if you wanted to have a secure cookie that expires in one hour, you'd use:
+所以,如果你想要一个安全的cookie,在一小时内到期,你可以使用:
 
 ```clojure
 {"secret" {:value "foobar", :secure true, :max-age 3600}}
