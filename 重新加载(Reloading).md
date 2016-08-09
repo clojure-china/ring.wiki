@@ -1,4 +1,4 @@
-Reloading namespaces when a source file is edited can be useful for development. The [ring-devel](https://github.com/ring-clojure/ring/tree/master/ring-devel) library provides middleware for this purpose.
+当一个源文件被修改后能够在开发中使用后,需要重新加载命名空间.[ring-devel](https://github.com/ring-clojure/ring/tree/master/ring-devel)库为此提供了中间件.
 
 ```clojure
 (ns myapp
