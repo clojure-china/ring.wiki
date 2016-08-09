@@ -1,6 +1,6 @@
-You can create Ring response maps manually (see [[Concepts]]), but the [ring.util.response][1] namespace contains a number of useful functions to make this task easier.
+你可以手动创建Ring响应maps(查看[[一些概念]]),但是[ring.util.response][1]命名空间包含许多可以让这个任务简单的实用函数:
 
-The `response` function creates a basic "200 OK" response:
+`response`函数创建了一个基本的"200 OK"响应
 
 ```clojure
 (response "Hello World")
@@ -10,7 +10,7 @@ The `response` function creates a basic "200 OK" response:
     :body "Hello World"}
 ```
 
-You can then use functions like `content-type` to alter the base response to add in additional headers and other components:
+你可以使用像`content-type`这样的函数去改变基础响应来添加一个额外的headers和其他组件:
 
 ```clojure
 (-> (response "Hello World")
@@ -21,7 +21,7 @@ You can then use functions like `content-type` to alter the base response to add
     :body "Hello World"}
 ```
 
-Special functions also exist to create redirects:
+特殊的函数来创建重定向:
 
 ```clojure
 (redirect "http://example.com")
@@ -31,7 +31,7 @@ Special functions also exist to create redirects:
     :body ""}
 ```
 
-And to return static files or resources:
+返回静态文件或者资源:
 
 ```clojure
 (file-response "readme.html" {:root "public"})
@@ -48,6 +48,6 @@ And to return static files or resources:
     :body (io/input-stream (io/resource "public/readme.html"))}
 ```
 
-More information on these functions and others can be found in the [ring.util.response API documentation][1].
+关于这些函数和其他函数的信息可以访问[ring.util.response API documentation][1]来获取.
 
 [1]: http://ring-clojure.github.com/ring/ring.util.response.html
