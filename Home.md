@@ -1,26 +1,22 @@
-Ring is a low-level interface and library for building web applications in the [Clojure][1] programming language. It is similar to the Ruby [Rack][2] library, the [WSGI][3] in Python, or the Java Servlet specification.
+Ring在[clojure][1]中是一个构建web应用的底层接口和库.它和Ruby的[Rack][2],python里面的[WSGI][3]或者是Java Servlet规范相似.
 
 [1]: http://clojure.org/
 [2]: http://rack.github.io/
 [3]: http://wsgi.readthedocs.org/
 
-* [[Getting Started]]
-* [[Why Use Ring?]]
-* [[Concepts]]
-* [[Creating Responses]]
-* [[Static Resources]]
-* [[Content Types]]
-* [[Parameters]]
+* [[开始]]
+* [[为什么使用Ring?]]
+* [[一些概念]]
+* [[创建响应(Responses)]]
+* [[静态资源(Static Resources)]]
+* [[内容类型(Content Types)]]
+* [[参数(Parameters)]]
 * [[Cookies]]
-* [[Sessions]]
-* [[File Uploads]]
-* [[Reloading]]
-* [[Interactive Development]]
+* [[会话(Sessions)]]
+* [[文件上传]]
+* [[重新加载(Reloading)]]
+* [[交互环境(Interactive Development)]]
 * [[API|http://ring-clojure.github.io/ring/]]
-* [[Third-Party Libraries]]
-* [[Benchmarks]]
-* [[Examples]]
-
-### Translations
-
-* [[한국어(Korean)|https://github.com/hatemogi/ring/wiki]]
+* [[第三方库(Third-Party Libraries)]]
+* [[基准(Benchmarks)]]
+* [[例子]]
