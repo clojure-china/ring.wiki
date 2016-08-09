@@ -1,6 +1,6 @@
 ### Ring Wiki 中文版本, 如果发现翻译错误, 请及时帮助修改. 如果发现官方版本做出更新, 而中文版本落后, 也请及时帮助修改.
 
-Ring 在 [cClojure][1] 中是一个构建 Web 应用的底层接口和库. 它和 Ruby 的 [Rack][2], Python 里面的[WSGI][3] 或者 Java Servlet 规范相似.
+Ring 在 [Clojure][1] 中是一个构建 Web 应用的底层接口和库. 它和 Ruby 的 [Rack][2], Python 里面的[WSGI][3] 或者 Java Servlet 规范相似.
 
 [1]: http://clojure.org/
 [2]: http://rack.github.io/
