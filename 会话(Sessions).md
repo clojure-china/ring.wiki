@@ -1,6 +1,6 @@
 在Ring中,会话(Sessions)的工作方式可能跟你预计的有一点不同,因为Ring试图尽可能的变得函数式化.
 
-会话数据通过请求map中的`:session`ley被传递.下面的例子打印出会话中的当前的用户名.
+会话数据通过请求map中的`:session`key被传递.下面的例子打印出会话中的当前的用户名.
 
 ```clojure
 (use 'ring.middleware.session
