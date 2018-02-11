@@ -31,7 +31,7 @@
       (assoc :session nil)))
 ```
 
-如果你想简单的重新创建会话,由于特权提升,添加`:recreate`key到会话数据中.这将会导致会话标识符被发送到浏览器,由此去改变.
+如果你想简单的重新创建会话,由于特权提升,添加`:recreate`key到会话元数据(metadata)中.这将会导致会话标识符被发送到浏览器,由此去改变.
 
 ```clojure
 (defn handler [request]
